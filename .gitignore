@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+myenv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs, caches and test output
+.pytest_cache/
+.mypy_cache/
+coverage.xml
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+
+# AWS credentials and local config
+.aws/
+credentials
+
+# System files
+*.log

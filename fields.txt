@@ -1,0 +1,43 @@
+employee_name
+employer_name
+date_certification_requested
+date_certification_due
+employee_job_title
+job_description_attached (Checkbox/Boolean)
+employee_regular_work_schedule
+employee_essential_job_function
+health_care_provider_name
+health_care_provider_address
+health_care_provider_type
+health_care_provider_phone
+health_care_provider_fax
+health_care_provider_email
+condition_start_date
+condition_duration
+has_inpatient_care (Checkbox/Boolean)
+inpatient_care_dates(list)
+has_incapacity_plus_treatment (Checkbox/Boolean)
+incapacity_start_date
+incapacity_end_date
+incapacity_treatment_dates(list)
+has_continuing_treatment (Checkbox/Boolean)
+has_pregnancy (Checkbox/Boolean)
+expected_delivery_date
+has_chronic_condition (Checkbox/Boolean)
+has_permanent_or_long_term_condition (Checkbox/Boolean)
+has_conditions_requiring_multiple_treatments (Checkbox/Boolean)
+treatment_details 
+planned_treatment_dates(list)
+referral_nature_of_treatment
+referral_start_date
+referral_end_date
+referral_duration
+reduced_schedule_start_date
+reduced_schedule_end_date
+reduced_schedule_details
+incapacity_continuous_start_date
+incapacity_continuous_end_date
+intermittent_frequency_times
+intermittent_duration_value
+unable_to_perform_job_functions
+healthcare_provider_signature_date
